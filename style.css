@@ -1,0 +1,518 @@
+body{
+background-color: black;
+margin: 0px;
+overflow-x: hidden;
+}
+
+header{
+background-color: black;
+padding: 0px 50px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky; top: 0px;
+}
+
+.logo-mjv{
+color: white;
+font-size: 50px;
+display: flex; gap: 0px 50px;
+}
+
+.link{
+font-size: 20px;
+text-decoration: none;
+color: white;
+}
+
+nav{
+display: flex; gap: 30px;
+}
+
+.button{
+color: white;
+background-color: #151515;
+border: 1px solid #DDDDDD;
+font-size: 20px;
+padding: 15px 30px;
+border-radius: 10px;
+}
+
+hr{
+color: #000000;
+}
+
+
+/* header/ ke bd ka part */
+
+.center-elements-1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color: white;
+font-size: 30px;
+position: absolute; top: 230px; left: 20px;
+}
+
+.center-element-button{
+font-size: 15px;
+background-color: white;
+border-radius: 6px;
+width: 300px;
+padding: 13px;
+position: relative; top: 300px; left: 20px;
+}
+
+.element-2{
+color: white;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 20px;
+letter-spacing: 5px;
+position: relative; top: 495px; left: 20px;
+word-spacing: 2px;
+}
+
+.img-about-us{
+position: absolute; top: 800px;
+}
+
+.about-span{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color: white;
+position: relative; top: 1300px; left: 590px;
+font-size: 30px;
+letter-spacing: 10px;
+}
+
+.about-span-2{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color: white;
+position: relative; top: 1400px; left: 230px;
+font-size: 50px;
+letter-spacing: 10px;
+}
+
+.about-span-3{
+width: 800px;
+color: white;
+font-size: 20px;
+position: absolute; top: 1640px; left: 300px;
+text-align: center;
+}
+
+#our-services{
+color: white;
+position: relative; top: 1600px;
+}
+
+.span-our-services{
+    letter-spacing: 10px;
+font-size: 20px;
+margin-left: 20px;
+}
+
+.span-our-services-2{
+font-size: 45px;
+
+}
+
+.para-footer{
+font-size: 20px;
+margin-left: 20px;
+}
+
+.button-services{
+color: white;
+width: 250px;
+padding: 20px;
+margin-left: 20px;
+border-radius: 10px;
+background-color: #151515;
+border: 1px solid white;
+}
+
+.cards{
+margin-left: 20px;
+}
+
+
+/* 
+card-1 */
+.card-1{
+border: 1px solid grey;
+border-radius: 10px;
+width: 400px;
+height: 300px;
+}
+
+.card-svg-border-1{
+height: 60px;
+width: 60px;
+margin: 20px;
+border: 1px solid white;
+border-radius: 10px;
+}
+
+.card-svg-1{
+height: 50px;
+width: 50px;
+margin: 5px;
+}
+
+.card-elements{
+margin-left: 20px;
+}
+
+.get-started-button{
+width: 90px;
+font-size: 13px;
+color: white;
+background-color: black;
+border:1px solid #000000;
+}
+
+.svg-arrow{
+width: 20px;
+height: 20px;
+color: white;
+display: inline-block;
+margin: 10px 0px 0px 0px;
+} 
+/* end of 1st card */
+
+/* 
+2nd card */
+
+.card-2{
+border: 1px solid grey;
+border-radius: 10px;
+width: 400px;
+height: 300px;
+}
+
+.card-svg-border-2{
+height: 60px;
+width: 60px;
+margin: 20px;
+border: 1px solid white;
+border-radius: 10px;
+}
+
+.card-svg-2{
+height: 50px;
+width: 50px;
+margin: 5px;
+}
+
+.card-elements{
+margin-left: 20px;
+}
+
+.get-started-button{
+width: 90px;
+font-size: 13px;
+color: white;
+background-color: black;
+border:1px solid #000000;
+}
+
+.svg-arrow{
+width: 20px;
+height: 20px;
+color: white;
+display: inline-block;
+margin: 10px 0px 0px 0px;
+} 
+/* end of 2nd card */
+
+/* start of card 3 */
+
+.card-3{
+border: 1px solid grey;
+border-radius: 10px;
+width: 400px;
+height: 300px;
+}
+
+.card-svg-border-3{
+height: 60px;
+width: 60px;
+margin: 20px;
+border: 1px solid white;
+border-radius: 10px;
+}
+
+.card-svg-3{
+height: 50px;
+width: 50px;
+margin: 5px;
+}
+
+.card-elements{
+margin-left: 20px;
+}
+
+.get-started-button{
+width: 90px;
+font-size: 13px;
+color: white;
+background-color: black;
+border:1px solid #000000;
+}
+
+.svg-arrow{
+width: 20px;
+height: 20px;
+color: white;
+display: inline-block;
+margin: 10px 0px 0px 0px;
+}
+/* end of card 3  */
+
+
+/* first-row-cards */
+.first-3-cards{
+display: flex;
+}
+
+/* 4th card */
+.card-4{
+border: 1px solid grey;
+border-radius: 10px;
+width: 400px;
+height: 300px;
+display: inline-block;
+margin-left: 20px;
+}
+
+.card-svg-border-4{
+height: 60px;
+width: 60px;
+margin: 20px;
+border: 1px solid white;
+border-radius: 10px;
+}
+
+.card-svg-4{
+height: 50px;
+width: 50px;
+margin: 5px;
+}
+
+.card-elements{
+margin-left: 20px;
+}
+
+.get-started-button{
+width: 90px;
+font-size: 13px;
+color: white;
+background-color: black;
+border:1px solid #000000;
+}
+
+.svg-arrow{
+width: 20px;
+height: 20px;
+color: white;
+display: inline-block;
+margin: 10px 0px 0px 0px;
+}
+
+/* end of first card */
+
+/* 5th card */
+
+
+.card-5{
+border: 1px solid grey;
+border-radius: 10px;
+display: inline-block;
+width: 400px;
+margin-left: 20px;
+height: 300px;
+}
+
+.card-svg-border-5{
+height: 60px;
+width: 60px;
+margin: 20px;
+border: 1px solid white;
+border-radius: 10px;
+}
+
+.card-svg-5{
+height: 50px;
+width: 50px;
+margin: 5px;
+}
+
+.card-elements{
+margin-left: 20px;
+}
+
+.get-started-button{
+width: 90px;
+font-size: 13px;
+color: white;
+background-color: black;
+border:1px solid #000000;
+}
+
+.svg-arrow{
+width: 20px;
+height: 20px;
+color: white;
+display: inline-block;
+margin: 10px 0px 0px 0px;
+} 
+
+/* end of 2nd card */
+
+/* 6th card */
+
+.card-6{
+border: 1px solid grey;
+border-radius: 10px;
+display: inline-block;
+margin-left: 20px;
+width: 400px;
+height: 300px;
+}
+
+.card-svg-border-6{
+height: 60px;
+width: 60px;
+margin: 20px;
+border: 1px solid white;
+border-radius: 10px;
+}
+
+.card-svg-6{
+height: 50px;
+width: 50px;
+margin: 5px;
+}
+
+.card-elements{
+margin-left: 20px;
+}
+
+.get-started-button{
+width: 90px;
+font-size: 13px;
+color: white;
+background-color: black;
+border:1px solid #000000;
+}
+
+.svg-arrow{
+width: 20px;
+height: 20px;
+color: white;
+display: inline-block;
+margin: 10px 0px 0px 0px;
+} 
+
+
+/* 2nd row cards */
+.card-row-2{
+display: flex;
+}
+
+
+header{
+background-color: black;
+padding: 0px 50px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky; top: 0px;
+}
+
+
+.contact-us-head{
+letter-spacing: 5px;
+font-size: 25px;
+margin-left: 200px;
+}
+
+.span-1-footer{
+font-size: 50px;
+margin-left: 200px;
+}
+
+.span-2-footer{
+font-size: 50px;
+margin-left: 200px;
+}
+
+.span-3-footer{
+margin-left: 200px;
+font-size: 25px;
+}
+
+.span-4-footer{
+font-size: 25px;
+margin-left: 200px;
+}
+
+.first-name-button{
+width: 400px;
+padding: 10px;
+color: white;
+padding-left: 10px;
+font-size: 20px;
+background-color: black;
+}
+
+.first-button-name{
+margin-left: 200px;
+}
+
+.email-button{
+margin-left: 200px;
+font-size: 20px;
+}
+
+.first-email-button{
+width: 400px;
+padding: 10px;
+color: white;
+padding-left: 10px;
+font-size: 20px;
+background-color: #000000;
+}
+
+.first-inquiry-button{
+width: 400px;
+padding: 10px;
+margin-bottom: 8px;
+padding-bottom: 70px;
+color: white;
+padding-left: 10px;
+font-size: 20px;
+background-color: #000000;
+}
+
+.inquiry-button{
+margin-left: 200px;
+font-size: 20px;
+}
+
+.first-inquiry-button ::placeholder{
+padding: 0px;
+}
+
+.send-button{
+width: 427px;
+height: 50px;
+font-size: 20px;
+background-color: grey;
+color: white;
+border-radius: 10px;
+}
+
+.img-footer{
+width: 400px;
+height: 600px;
+position: absolute; top: 1300px; left: 800px;
+}
